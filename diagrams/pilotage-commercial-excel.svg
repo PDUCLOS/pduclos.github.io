@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="430" viewBox="0 0 1340 430" font-family="Helvetica, Arial, sans-serif"><rect width="100%" height="100%" fill="#fff"/><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="20.0" y="41.3" text-anchor="start" font-size="18" font-weight="700" fill="#0F172A">Pilotage commercial — relevés terrain sous Excel — pipeline</text>
+<rect x="20.0" y="64.0" width="200.0" height="274.0" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1" opacity="0.35"/>
+<text x="120.0" y="86.8" text-anchor="middle" font-size="11" font-weight="700" fill="#D97706">01 · SOURCES</text>
+<rect x="38.0" y="140.0" width="164.0" height="54.0" rx="8" fill="#FFFFFF" stroke="#D97706" stroke-width="1.6" opacity="1.0"/>
+<text x="120.0" y="171.2" text-anchor="middle" font-size="12" font-weight="400" fill="#0F172A">Visite client</text>
+<rect x="38.0" y="212.0" width="164.0" height="54.0" rx="8" fill="#FFFFFF" stroke="#D97706" stroke-width="1.6" opacity="1.0"/>
+<text x="120.0" y="235.7" text-anchor="middle" font-size="12" font-weight="400" fill="#0F172A">Exports ERP : ventes,</text>
+<text x="120.0" y="250.7" text-anchor="middle" font-size="12" font-weight="400" fill="#0F172A">devis</text>
+<rect x="240.0" y="64.0" width="200.0" height="274.0" rx="8" fill="#FFE4E6" stroke="#E11D48" stroke-width="1" opacity="0.35"/>
+<text x="340.0" y="86.8" text-anchor="middle" font-size="11" font-weight="700" fill="#E11D48">02 · COMMERCIAL</text>
+<rect x="258.0" y="104.0" width="164.0" height="54.0" rx="8" fill="#FFFFFF" stroke="#E11D48" stroke-width="1.6" opacity="1.0"/>
+<text x="340.0" y="135.2" text-anchor="middle" font-size="12" font-weight="400" fill="#0F172A">Tournée et 3 points</text>
+<rect x="258.0" y="176.0" width="164.0" height="54.0" rx="8" fill="#FFFFFF" stroke="#E11D48" stroke-width="1.6" opacity="1.0"/>
+<text x="340.0" y="199.7" text-anchor="middle" font-size="12" font-weight="400" fill="#0F172A">Besoins, prix,</text>
+<text x="340.0" y="214.7" text-anchor="middle" font-size="12" font-weight="400" fill="#0F172A">prévisions</text>
+<rect x="258.0" y="248.0" width="164.0" height="54.0" rx="8" fill="#FFFFFF" stroke="#E11D48" stroke-width="1.6" opacity="1.0"/>
+<text x="340.0" y="279.2" text-anchor="middle" font-size="12" font-weight="400" fill="#0F172A">Vue 360 client</text>
+<rect x="460.0" y="64.0" width="200.0" height="274.0" rx="8" fill="#E0F2FE" stroke="#0284C7" stroke-width="1" opacity="0.35"/>
+<text x="560.0" y="86.8" text-anchor="middle" font-size="11" font-weight="700" fill="#0284C7">03 · LUNDI</text>
+<rect x="478.0" y="176.0" width="164.0" height="54.0" rx="8" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.6" opacity="1.0"/>
+<text x="560.0" y="207.2" text-anchor="middle" font-size="12" font-weight="400" fill="#0F172A">Envoi du fichier</text>
+<rect x="680.0" y="64.0" width="200.0" height="274.0" rx="8" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1" opacity="0.35"/>
+<text x="780.0" y="86.8" text-anchor="middle" font-size="11" font-weight="700" fill="#7C3AED">04 · CLASSEUR MAÎTRE</text>
+<rect x="698.0" y="140.0" width="164.0" height="54.0" rx="8" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.6" opacity="1.0"/>
+<text x="780.0" y="171.2" text-anchor="middle" font-size="12" font-weight="400" fill="#0F172A">Relevés empilés</text>
+<rect x="698.0" y="212.0" width="164.0" height="54.0" rx="8" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.6" opacity="1.0"/>
+<text x="780.0" y="243.2" text-anchor="middle" font-size="12" font-weight="400" fill="#0F172A">Exports empilés</text>
+<rect x="900.0" y="64.0" width="200.0" height="274.0" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1" opacity="0.35"/>
+<text x="1000.0" y="86.8" text-anchor="middle" font-size="11" font-weight="700" fill="#2563EB">05 · RÈGLES</text>
+<rect x="918.0" y="140.0" width="164.0" height="54.0" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6" opacity="1.0"/>
+<text x="1000.0" y="171.2" text-anchor="middle" font-size="12" font-weight="400" fill="#0F172A">Dernière version retenue</text>
+<rect x="918.0" y="212.0" width="164.0" height="54.0" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6" opacity="1.0"/>
+<text x="1000.0" y="243.2" text-anchor="middle" font-size="12" font-weight="400" fill="#0F172A">22 contrôles croisés</text>
+<rect x="1120.0" y="64.0" width="200.0" height="274.0" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="1" opacity="0.35"/>
+<text x="1220.0" y="86.8" text-anchor="middle" font-size="11" font-weight="700" fill="#0D9488">06 · LECTURE</text>
+<rect x="1138.0" y="140.0" width="164.0" height="54.0" rx="8" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.6" opacity="1.0"/>
+<text x="1220.0" y="171.2" text-anchor="middle" font-size="12" font-weight="400" fill="#0F172A">Vue du lundi</text>
+<rect x="1138.0" y="212.0" width="164.0" height="54.0" rx="8" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.6" opacity="1.0"/>
+<text x="1220.0" y="243.2" text-anchor="middle" font-size="12" font-weight="400" fill="#0F172A">Synthèse direction</text>
+<rect x="20.0" y="358.0" width="1300.0" height="40.0" rx="8" fill="#F1F5F9" stroke="#475569" stroke-width="1" opacity="1.0" stroke-dasharray="5 4"/>
+<text x="670.0" y="382.2" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">Excel sans macro · généré par Python · exports ERP en lecture seule · aucun nom de contact</text>
+<path d="M202.0 167.0 L230.0 167.0 L230.0 131.0 L258.0 131.0" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M202.0 167.0 L230.0 167.0 L230.0 203.0 L258.0 203.0" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M202.0 239.0 L230.0 239.0 L230.0 275.0 L258.0 275.0" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M340.0 230.0 L340.0 248.0" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M422.0 131.0 L450.0 131.0 L450.0 203.0 L478.0 203.0" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M422.0 203.0 L450.0 203.0 L450.0 203.0 L478.0 203.0" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M642.0 203.0 L670.0 203.0 L670.0 167.0 L698.0 167.0" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M642.0 203.0 L670.0 203.0 L670.0 239.0 L698.0 239.0" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M862.0 167.0 L890.0 167.0 L890.0 167.0 L918.0 167.0" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M862.0 239.0 L890.0 239.0 L890.0 167.0 L918.0 167.0" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M1000.0 194.0 L1000.0 212.0" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M1082.0 239.0 L1110.0 239.0 L1110.0 167.0 L1138.0 167.0" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M1082.0 239.0 L1110.0 239.0 L1110.0 239.0 L1138.0 239.0" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+</svg>

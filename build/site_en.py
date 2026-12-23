@@ -42,7 +42,7 @@ STACK_EN = [
                               ("Power BI / DAX / Power Query", 5, "Carrier, Buyvera BI"),
                               ("Streamlit", 4, "LyonFlow, Stripe, Fraud, HVAC, RAG"),
                               ("SAP / ERP", 4, "Carrier, Buyvera, 20 years in distribution"),
-                              ("Advanced Excel / VBA", 5, "Carrier, Buyvera"),
+                              ("Advanced Excel / VBA", 5, "Carrier, Buyvera, Sales management"),
                               ("Governance / GDPR / AI Act", 4, "Buyvera (11 profiles, GDPR/AI Act audit), Rhône Distribution, Spotify, LyonFlow")]),
 ]
 
@@ -107,7 +107,7 @@ BLOCS_EN = [
       "20 years in B2B industrial distribution: HVAC, energy, supply chain, key accounts",
       "Report to decision-makers: dashboards, business applications, presentations, business arguments"],
      ["Power BI / DAX / Power Query", "Advanced Excel / VBA", "SAP / ERP", "React / TypeScript (Vite, Tailwind)", "Streamlit"],
-     ["achats-negociation", "buyvera-bi", "carrier-reporting", "marche-hvac"]),
+     ["achats-negociation", "buyvera-bi", "carrier-reporting", "pilotage-commercial-excel", "marche-hvac"]),
 ]
 
 # Assessment passed for each block (RNCP 38777 assessment framework)

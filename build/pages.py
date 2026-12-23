@@ -103,7 +103,7 @@ def project_page(p, projects, lang="fr"):
         <div class="section-container">
             <span class="section-label">// {p.get('pipe_label', t['p_pipe_label'])}</span>
             <h2>{p.get('pipe_title', t['p_pipe_title'])}</h2>
-            <p>{t['p_pipe_intro']}</p>
+            <p>{p.get('pipe_intro', t['p_pipe_intro'])}</p>
             {repo_cards(p, lang)}
             {interactive(p, diagrams, partial(figure, lang=lang), lang)}
             <h3 class="pl-steps-title">{t['p_steps']}</h3>
