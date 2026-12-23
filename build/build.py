@@ -200,7 +200,7 @@ STACK = [
                               ("Power BI / DAX / Power Query", 5, "Carrier, Buyvera BI"),
                               ("Streamlit", 4, "LyonFlow, Stripe, Fraude, HVAC, RAG"),
                               ("SAP / ERP", 4, "Carrier, Buyvera, 20 ans de distribution"),
-                              ("Excel avancé / VBA", 5, "Carrier, Buyvera"),
+                              ("Excel avancé / VBA", 5, "Carrier, Buyvera, Pilotage commercial"),
                               ("Gouvernance / RGPD / AI Act", 4, "Buyvera (11 profils, audit RGPD/AI Act), Rhône Distribution, Spotify, LyonFlow")]),
 ]
 

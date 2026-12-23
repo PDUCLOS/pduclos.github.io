@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales management in Excel — from the field to the next action — Patrice Duclos</title>
+    <meta name="description" content="Prototype for the sales force of a fictitious industrial distributor: each sales rep prepares visits and records needs, competitor prices and purchase forecasts in their own Excel workbook. On Monday, a master workbook brings everything together without counting the same invoice twice. Written business rules, cross-checks, no contact names, nothing written to the ERP.">
+    <meta name="robots" content="index, follow, noai, noimageai">
+    <meta name="tdm-reservation" content="1">
+    <meta name="tdm-policy" content="https://pduclos.github.io/LICENSE.txt">
+    <meta name="copyright" content="© 2026 Patrice Duclos — tous droits réservés">
+    <meta property="og:title" content="Sales management in Excel — from the field to the next action — Patrice Duclos">
+    <meta property="og:description" content="Prototype for the sales force of a fictitious industrial distributor: each sales rep prepares visits and records needs, competitor prices and purchase forecasts in their own Excel workbook. On Monday, a master workbook brings everything together without counting the same invoice twice. Written business rules, cross-checks, no contact names, nothing written to the ERP.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://pduclos.github.io/en/projects/pilotage-commercial-excel.html">
+    <link rel="canonical" href="https://pduclos.github.io/en/projects/pilotage-commercial-excel.html">
+    <link rel="alternate" hreflang="fr" href="https://pduclos.github.io/projets/pilotage-commercial-excel.html">
+    <link rel="alternate" hreflang="en" href="https://pduclos.github.io/en/projects/pilotage-commercial-excel.html">
+    <link rel="alternate" hreflang="x-default" href="https://pduclos.github.io/projets/pilotage-commercial-excel.html">
+    <meta property="og:locale" content="en_US">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/style.css?v=11">
+</head>
+<body>
+    <nav>
+        <a href="/en/" class="nav-logo">P<span>.</span>D</a>
+        <button class="nav-toggle" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links">
+            <li><a href="/en/#about">Background</a></li>
+            <li class="has-dropdown">
+                <a href="/en/projects/" class="dropdown-toggle" aria-current="page">Projects</a>
+                <ul class="dropdown">
+                    <li><a href="/en/projects/">All projects<small>overview · MLOps matrix</small></a></li>
+                    <li class="dropdown-sep" aria-hidden="true"></li>
+                    <li><a href="/en/projects/achats-negociation.html">Buyvera — procurement negotiation<small>Flagship project · Personal project · MVP deployed</small></a></li><li><a href="/en/projects/rhone-distribution.html">Rhône Distribution — Snowflake + dbt<small>Snowflake · dbt · SQL · Access governance</small></a></li><li><a href="/en/projects/buyvera-bi.html">Buyvera BI — procurement Power BI<small>Power BI · DAX · TMDL · Machine learning</small></a></li><li><a href="/en/projects/visiontrack.html">VisionTrack — on-premise computer vision<small>Computer vision · People and road traffic · 100% on-premise</small></a></li><li><a href="/en/projects/lyonflow.html">LyonFlow<small>MLOps · Urban mobility</small></a></li><li><a href="/en/projects/copilote-erp.html">Grounded ERP copilot (RAG + SQL + LLMOps)<small>Generative AI · RAG · LLMOps · Kubernetes</small></a></li><li><a href="/en/projects/stripe-fraude-temps-reel.html">Stripe — real-time fraud<small>Data Architecture · Streaming · RNCP 38777 Block 2</small></a></li><li><a href="/en/projects/maintenance-predictive.html">Vibration-based predictive maintenance<small>Industrial ML · Signal · MLOps</small></a></li><li><a href="/en/projects/carrier-reporting.html">Carrier — HVAC Europe performance management<small>Professional experience · 12 months · In production</small></a></li><li><a href="/en/projects/pilotage-commercial-excel.html" aria-current="page">Sales management — field records in Excel<small>Excel · Python · Business rules · GDPR</small></a></li><li><a href="/en/projects/copilot-maintenance.html">Maintenance copilot (local RAG)<small>Generative AI · RAG · Local LLM</small></a></li><li><a href="/en/projects/detection-fraude.html">Automated fraud detection<small>ML in production · Alerting · RNCP 38777 Block 3</small></a></li><li><a href="/en/projects/marche-hvac.html">French HVAC market<small>Data Engineering · Forecasting · Energy</small></a></li><li><a href="/en/projects/gouvernance-spotify.html">Data Governance — Spotify<small>Data Governance · Consulting · RNCP 38777 Block 1</small></a></li><li><a href="/en/projects/mcp-open-data.html">Open data MCP servers<small>Agentic AI · Model Context Protocol</small></a></li><li><a href="/en/projects/csvtraitement.html">Csvtraitement<small>Python tool · ERP data quality</small></a></li><li><a href="/en/projects/predictira.html">PredictIRA<small>Public health ML · Team project, revived in 2026</small></a></li>
+                    <li class="dropdown-sep" aria-hidden="true"></li>
+                    <li><a href="https://buyvera.fr/en/">Product website — Buyvera<small>procurement project · bilingual site</small></a></li>
+                    <li><a href="/presentations/plateforme-tarifs.html">Sales deck (in French)<small>procurement project · 38 slides</small></a></li>
+                    <li><a href="/presentations/hausses-tarifaires.html">Technical deck (in French)<small>procurement project · 21 slides</small></a></li>
+                </ul>
+            </li>
+            <li><a href="/en/skills.html">Skills</a></li>
+            <li><a href="/en/stack.html">MLOps stack</a></li>
+            <li><a href="/en/recruiters.html">Recruiters</a></li>
+            <li><a href="/en/tech-profile.html">Tech profile</a></li>
+            <li><a href="/en/#contact" class="nav-cta">Contact</a></li>
+            <li><a href="/projets/pilotage-commercial-excel.html" class="lang-switch" hreflang="fr" lang="fr" title="Version française" aria-label="Version française">FR</a></li>
+        </ul>
+    </nav>
+
+    <header class="page-hero">
+        <div class="hero-bg-grid"></div>
+        <div class="hero-glow hero-glow-1"></div>
+        <div class="hero-content">
+            <div class="live-badge" style="position:static;display:inline-flex;margin-bottom:1.2rem"><span class="live-dot"></span> PROTOTYPE, FICTITIOUS DATA</div>
+            <div class="breadcrumb"><a href="/en/">Home</a> / <a href="/en/projects/">Projects</a> / Sales management — field records in Excel</div>
+            <span class="project-tag" style="color:var(--accent)">Excel · Python · Business rules · GDPR</span>
+            <h1>Sales management: <span class="highlight">from the field to the next action</span></h1>
+            <p class="lead">Prototype for the sales force of a fictitious industrial distributor: each sales rep prepares visits and records needs, competitor prices and purchase forecasts in their own Excel workbook. On Monday, a master workbook brings everything together without counting the same invoice twice. Written business rules, cross-checks, no contact names, nothing written to the ERP.</p>
+            <div class="kpi-row"><div class="kpi"><b>2</b><span>workbooks: sales rep and manager</span></div><div class="kpi"><b>23</b><span>written business rules</span></div><div class="kpi"><b>22</b><span>cross-checks</span></div><div class="kpi"><b>0</b><span>macros, 0 contact names</span></div></div>
+            <div class="btn-row"><a href="#vues" class="contact-btn contact-btn-primary">See the screens <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a><a href="#regles" class="contact-btn contact-btn-secondary">Business rules <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a><a href="#rgpd" class="contact-btn contact-btn-secondary">GDPR <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></div>
+        </div>
+    </header>
+
+    <section class="page-section">
+        <div class="section-container">
+            <span class="section-label">// In 30 seconds</span>
+            <h2>The problem, the answer, the proof</h2>
+            <div style="margin-bottom:2rem"><p>The ERP knows what the customer buys. What they buy elsewhere, at what price and what they plan to buy often stays in the sales rep's head. The prototype captures that knowledge without a CRM project, using a tool teams already have: Excel.</p><p>I defined the workflow, the data to record and the compliance requirements. The workbooks are produced by Python scripts written with an AI assistant.</p><p><em>Data: everything is invented (50 customers, 10 families, sales, quotes, competitors). This is not client work.</em></p></div>
+            <div class="two-col">
+                <div class="arg-card arg-card--rh reveal">
+                    <span class="arg-label">For recruiters · business value</span>
+                    <ul><li><strong>Business first</strong>: 20 years of B2B field experience to know what a sales rep will agree to enter, and what they never will.</li><li><strong>An immediate gain for the person entering data</strong>: the customer view updates as soon as a line is complete.</li><li><strong>Figures you can challenge before they are displayed</strong>: definitions are written, with the question to settle.</li><li><strong>An honest status</strong>: a prototype, with what still has to be tried.</li></ul>
+                </div>
+                <div class="arg-card arg-card--tech reveal">
+                    <span class="arg-label">For tech teams · what the code proves</span>
+                    <ul><li>Workbooks generated with <strong>Python</strong>: structured tables, drop-down lists, charts, locked reading sheets.</li><li><strong>Dated stacking</strong> of exports: the latest version of each document is used, the history stays.</li><li><strong>Latest submission</strong> per sales rep: older lines remain visible without entering the totals.</li><li><strong>Formulas only</strong>, no macros: nothing to authorise on the computer.</li><li><strong>Cross-checks</strong>: each total is compared with a second calculation, expected gap zero.</li></ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="page-section alt" id="circuit">
+        <div class="section-container">
+            <span class="section-label">// Workflow</span>
+            <h2>Data entry on the road, reading on Monday</h2>
+            
+<div class="table-wrap"><table class="stack-table">
+    <thead><tr><th>When</th><th>Who</th><th>What happens</th></tr></thead>
+    <tbody>
+        <tr><td>Before the visit</td><td>Sales rep</td><td>Picks a customer: sales, quotes to chase, potential and open actions fit on one screen. Sets the goal of the visit.</td></tr>
+        <tr><td>After the visit</td><td>Sales rep</td><td>Three points chosen from lists (the customer's issue, the answer given, the solution offered), then the next action and its date.</td></tr>
+        <tr><td>Monday</td><td>Sales rep</td><td>Pastes the ERP export and sends the file. The field records stay in place.</td></tr>
+        <tr><td>Monday</td><td>Sales manager</td><td>Brings the files together in a master workbook that keeps the history, then reads the checks.</td></tr>
+        <tr><td>Afterwards</td><td>Management</td><td>A one-page summary to save as PDF, with no sales rep named.</td></tr>
+    </tbody></table></div>
+<p style="margin-top:1rem">This is not one more visit report: every value can be filtered, counted and turned into an action with the customer.</p>
+        </div>
+    </section>
+
+    <section class="page-section" id="vues">
+        <div class="section-container">
+            <span class="section-label">// Screens</span>
+            <h2>Two readings of the same data</h2>
+            <div class="two-col" style="align-items:start"><div style="min-width:0"><div class="pipeline-figure" style="padding:.6rem"><img src="/media/pilotage-commercial-excel/vue-client.webp" alt="Customer 360 view: indicators, revenue, recorded needs and purchases by family, quotes, competitor prices and actions" loading="lazy" draggable="false" style="min-width:0"></div><p class="code-caption"><strong>The sales rep</strong>, before the visit: the customer 360 view (in French).</p></div><div style="min-width:0"><div class="pipeline-figure" style="padding:.6rem"><img src="/media/pilotage-commercial-excel/synthese-direction.webp" alt="Management summary: indicators, monthly revenue, recorded needs and purchases by family" loading="lazy" draggable="false" style="min-width:0"></div><p class="code-caption"><strong>Management</strong>, on Monday: the top of the summary page (in French).</p></div></div><p class="code-caption">Fictitious amounts from the demo dataset, not results. Customers and competitors are invented.</p>
+        </div>
+    </section>
+
+    <section class="page-section alt" id="regles">
+        <div class="section-container">
+            <span class="section-label">// Business rules</span>
+            <h2>Write the definitions before the charts</h2>
+            
+<p>People trust a dashboard only when its definitions are written down. The prototype includes a dictionary of <strong>23 business rules</strong>,
+each with its definition, formula, source field and open question: revenue counted, credit notes, active or lost customer,
+quote status, potential of a missing product family. They are starting assumptions, to be validated by the business before any real figure.</p>
+<p style="margin-top:1rem"><strong>The trap avoided:</strong> every Monday brings a full export. Adding up three exports would count revenue
+almost three times. The workbook keeps the whole history but only uses the latest version of each invoice and each quote.</p>
+<p style="margin-top:1rem"><strong>22 checks</strong> compare each total with a second calculation. If a gap appears, the views must not be shown.</p>
+        </div>
+    </section>
+
+    <section class="page-section" id="rgpd">
+        <div class="section-container">
+            <span class="section-label">// Compliance</span>
+            <h2>GDPR and AI: choices made at prototype stage</h2>
+            
+<div class="table-wrap"><table class="stack-table">
+    <thead><tr><th>Risk</th><th>Choice made in the prototype</th></tr></thead>
+    <tbody>
+        <tr><td>Contact names in files that travel</td><td>No contact, no phone number: a customer is a company and a code.</td></tr>
+        <tr><td>Free comments about a person</td><td>No free-text field in the visit records: everything is chosen from a list.</td></tr>
+        <tr><td>Monitoring of sales reps</td><td>No ranking; figures are read by customer and in total. Employees must be informed before use.</td></tr>
+        <tr><td>Wrong data sent back to the ERP</td><td>Read-only exports, never any write-back.</td></tr>
+        <tr><td>An AI assistant plugged in without rules</td><td>A dictionary describes every column. Using an assistant still has to be tested, then framed (GDPR, AI Act).</td></tr>
+    </tbody></table></div>
+<p style="margin-top:1rem">Before any real data: approval from IT and the data protection contact, and restricted access to the workbook.</p>
+        </div>
+    </section>
+
+    <section class="page-section alt" id="pipeline">
+        <div class="section-container">
+            <span class="section-label">// Pipeline & architecture</span>
+            <h2>End-to-end architecture</h2>
+            <p>The path of the data, from the visit to the summary. Animate the flow or click a block to follow its dependencies.</p>
+            
+            
+            <div class="pl" data-pl id="pl-pilotage-commercial-excel">
+                <div class="pl-tabs" role="tablist"><button type="button" class="pl-tab" aria-selected="true" data-tab="live">▶ Interactive pipeline</button><button type="button" class="pl-tab" aria-selected="false" data-tab="d0">Pipeline diagram (draw.io)</button></div>
+                <div class="pl-panel" data-panel="live">
+                    <div class="pl-toolbar">
+                        <button type="button" class="pl-play">▶ Play the data flow</button>
+                        <button type="button" class="pl-reset" hidden>Show all</button>
+                        <span class="pl-hint">Click a block to see what feeds it and what it feeds.</span>
+                    </div>
+                    <div class="pl-scroll"><div class="pl-canvas" style="--n:6">
+                        <svg class="pl-edges" aria-hidden="true"></svg>
+                        <div class="pl-cols"><div class="pl-col" data-col="0" style="--k:#D97706"><h4><span>01</span>Sources</h4><button type="button" class="pl-node" data-id="s0n0">Customer visit</button><button type="button" class="pl-node" data-id="s0n1">ERP exports: sales, quotes</button></div><div class="pl-col" data-col="1" style="--k:#E11D48"><h4><span>02</span>Sales rep</h4><button type="button" class="pl-node" data-id="s1n0">Visits and 3 points</button><button type="button" class="pl-node" data-id="s1n1">Needs, prices, forecasts</button><button type="button" class="pl-node" data-id="s1n2">Customer 360 view</button></div><div class="pl-col" data-col="2" style="--k:#0284C7"><h4><span>03</span>Monday</h4><button type="button" class="pl-node" data-id="s2n0">File sent</button></div><div class="pl-col" data-col="3" style="--k:#7C3AED"><h4><span>04</span>Master workbook</h4><button type="button" class="pl-node" data-id="s3n0">Stacked field records</button><button type="button" class="pl-node" data-id="s3n1">Stacked exports</button></div><div class="pl-col" data-col="4" style="--k:#2563EB"><h4><span>05</span>Rules</h4><button type="button" class="pl-node" data-id="s4n0">Latest version used</button><button type="button" class="pl-node" data-id="s4n1">22 cross-checks</button></div><div class="pl-col" data-col="5" style="--k:#0D9488"><h4><span>06</span>Reading</h4><button type="button" class="pl-node" data-id="s5n0">Monday view</button><button type="button" class="pl-node" data-id="s5n1">Management summary</button></div></div>
+                    </div></div>
+                    <div class="pl-band" style="--k:#475569">Excel without macros · generated with Python · read-only ERP exports · no contact names</div>
+                    <div class="pl-info" aria-live="polite"></div>
+                    <div class="pl-legend"><span><i class="solid"></i>data flow</span><span><i class="dash"></i>monitoring / retraining loop</span></div>
+                    <script type="application/json" class="pl-data">[{"a": "s0n0", "b": "s1n0", "l": "", "d": false}, {"a": "s0n0", "b": "s1n1", "l": "", "d": false}, {"a": "s0n1", "b": "s1n2", "l": "", "d": false}, {"a": "s1n1", "b": "s1n2", "l": "", "d": false}, {"a": "s1n0", "b": "s2n0", "l": "", "d": false}, {"a": "s1n1", "b": "s2n0", "l": "", "d": false}, {"a": "s2n0", "b": "s3n0", "l": "", "d": false}, {"a": "s2n0", "b": "s3n1", "l": "", "d": false}, {"a": "s3n0", "b": "s4n0", "l": "", "d": false}, {"a": "s3n1", "b": "s4n0", "l": "", "d": false}, {"a": "s4n0", "b": "s4n1", "l": "", "d": false}, {"a": "s4n1", "b": "s5n0", "l": "", "d": false}, {"a": "s4n1", "b": "s5n1", "l": "", "d": false}]</script>
+                </div>
+                <div class="pl-panel" data-panel="d0">
+                <h3 class="pl-panel-title">Pipeline diagram (draw.io)</h3>
+                <div class="pl-zoom-tools" aria-hidden="true"><button type="button" data-z="in">+</button><button type="button" data-z="out">−</button><button type="button" data-z="reset">⟲</button><span>scroll / drag to navigate</span></div>
+                <div class="pipeline-figure"><img src="/diagrams/pilotage-commercial-excel.svg" alt="Pipeline diagram (draw.io)" loading="lazy" draggable="false"></div>
+            <div class="figure-actions"><a href="/diagrams/pilotage-commercial-excel.svg" target="_blank">⤢ Full screen (SVG)</a></div></div>
+            </div>
+            <h3 class="pl-steps-title">Step by step</h3>
+            <ol class="pipeline-steps"><li><strong>Prepare</strong> — the sales rep picks the visits, sets a goal for each, and reads the customer 360 view.</li><li><strong>Record</strong> — needs, competitor prices, forecasts, quote outcomes: one line, drop-down lists.</li><li><strong>Submit</strong> — on Monday, they paste the ERP export and send the file.</li><li><strong>Combine</strong> — the manager stacks records and exports; the latest version is used.</li><li><strong>Check and read</strong> — 22 checks, then the Monday view and the one-page summary.</li></ol>
+        </div>
+    </section>
+
+    <section class="page-section" id="points-forts">
+        <div class="section-container">
+            <span class="section-label">// Key strengths</span>
+            <h2>Key strengths of the solution</h2>
+            <ol class="pf-grid"><li class="pf-item reveal"><span class="pf-num">01</span><p><strong>Data that leads to an action</strong>: three points per visit, then what to do and by when.</p></li><li class="pf-item reveal"><span class="pf-num">02</span><p><strong>Verifiable figures</strong>: 23 written rules, 22 cross-checks, no double counting between exports.</p></li><li class="pf-item reveal"><span class="pf-num">03</span><p><strong>Compliance by design</strong>: no contacts, no free-text field in the visit records, no ranking of sales reps.</p></li><li class="pf-item reveal"><span class="pf-num">04</span><p><strong>Light to try</strong>: Excel and exports, with no macros and no ERP connection.</p></li></ol>
+        </div>
+    </section>
+
+    <section class="page-section alt" id="stack">
+        <div class="section-container">
+            <span class="section-label">// Tools & languages</span>
+            <h2>Tech stack and why these choices</h2>
+            <div class="two-col" style="margin-bottom:2rem;align-items:start">
+                <div class="skill-group"><h3 class="skill-group-title">Languages (share of code)</h3>
+                    <p class="code-caption" style="margin-top:1rem">Formula-based Excel workbooks, no macros, produced by Python scripts.</p></div>
+                <div class="skill-group"><h3 class="skill-group-title">Keywords</h3>
+                    <div class="project-tech"><span class="tech-badge">Excel</span><span class="tech-badge">Python</span><span class="tech-badge">ERP</span><span class="tech-badge">Business rules</span><span class="tech-badge">Data quality</span><span class="tech-badge">GDPR</span><span class="tech-badge">Sales management</span><span class="tech-badge">Business Analysis</span></div></div>
+            </div>
+            <div class="table-wrap"><table class="stack-table">
+                <thead><tr><th>Tool</th><th>Role in the project</th><th>What it demonstrates</th></tr></thead>
+                <tbody><tr><td>Excel</td><td>Data entry, 360 views, master workbook, summary</td><td>Start from the tool teams already use</td></tr><tr><td>Python</td><td>Generation of the workbooks and fictitious data</td><td>A reproducible prototype, changed by re-running a script</td></tr><tr><td>LibreOffice</td><td>Recalculation and rendering of the workbooks</td><td>Check the formulas outside Excel</td></tr><tr><td>Dictionary</td><td>Business rules and meaning of every column</td><td>Shared definitions before figures</td></tr></tbody></table></div>
+        </div>
+    </section>
+
+
+    <section class="page-section alt" id="suite">
+        <div class="section-container">
+            <span class="section-label">// Critical review</span>
+            <h2>Known limitations and next steps</h2>
+            <p style="margin-bottom:1.5rem">Documenting limitations honestly is part of the job: it lets a team make informed decisions.</p>
+            <div class="arg-card arg-card--ok"><ul><li>Prototype on fictitious data: no users, no client, no measured gain.</li><li>Calculations checked with LibreOffice. Still to try: desktop Excel, data entry on a phone or tablet, and an AI assistant on the tables.</li><li>The Monday merge is done by copy and paste. Next step: an automatic import with Power Query.</li><li>Lead times, back orders, disputes and special prices are left out: they should be read in the ERP, not re-entered.</li></ul></div>
+        </div>
+    </section>
+
+    <section class="page-section">
+        <div class="section-container pager">
+            <a href="/en/projects/carrier-reporting.html"><small>← Previous project</small>Carrier — HVAC Europe performance management</a>
+            <a class="next" href="/en/projects/copilot-maintenance.html"><small>Next project →</small>Maintenance copilot (local RAG)</a>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 Patrice Duclos — AI Architect — Lyon, France · <a href="/LICENSE.txt" style="color:var(--text-muted)">All rights reserved · no text and data mining or AI use</a> ·
+        <a href="https://github.com/PDUCLOS" style="color:var(--accent);text-decoration:none">GitHub</a> ·
+        <a href="https://www.linkedin.com/in/patrice-duclos-04819b96" style="color:var(--accent);text-decoration:none">LinkedIn</a>
+    </footer>
+    <script src="/assets/site.js?v=11"></script>
+</body>
+</html>

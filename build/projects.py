@@ -6,6 +6,7 @@ from copilote_erp import COPILOTE_ERP
 from visiontrack import VISIONTRACK
 from buyvera_bi import BUYVERA_BI
 from rhone_distribution import RHONE_DISTRIBUTION
+from pilotage_commercial import PILOTAGE_COMMERCIAL
 
 GH = "https://github.com/PDUCLOS/"
 
@@ -879,10 +880,11 @@ PROJECTS.insert(2, COPILOTE_ERP)
 PROJECTS.append(VISIONTRACK)
 PROJECTS.append(BUYVERA_BI)
 PROJECTS.append(RHONE_DISTRIBUTION)
+PROJECTS.append(PILOTAGE_COMMERCIAL)
 
 # Projets phares (en tête de /projets/), puis les autres projets en tuiles compactes.
 FEATURED = ("achats-negociation", "rhone-distribution", "buyvera-bi", "visiontrack", "lyonflow", "copilote-erp", "stripe-fraude-temps-reel", "maintenance-predictive")
-OTHERS = ("carrier-reporting", "copilot-maintenance", "detection-fraude", "marche-hvac", "gouvernance-spotify",
+OTHERS = ("carrier-reporting", "pilotage-commercial-excel", "copilot-maintenance", "detection-fraude", "marche-hvac", "gouvernance-spotify",
           "mcp-open-data", "csvtraitement", "predictira")
 _order = {slug: i for i, slug in enumerate(FEATURED + OTHERS)}
 assert set(_order) == {p["slug"] for p in PROJECTS}, "FEATURED + OTHERS doit couvrir tous les projets"

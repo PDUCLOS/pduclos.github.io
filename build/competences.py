@@ -66,7 +66,7 @@ BLOCS = [
       "20 ans de distribution industrielle B2B : HVAC, énergie, supply chain, grands comptes",
       "Restituer aux décideurs : tableaux de bord, applications métier, présentations, argumentaires"],
      ["Power BI / DAX / Power Query", "Excel avancé / VBA", "SAP / ERP", "React / TypeScript (Vite, Tailwind)", "Streamlit"],
-     ["achats-negociation", "buyvera-bi", "carrier-reporting", "marche-hvac"]),
+     ["achats-negociation", "buyvera-bi", "carrier-reporting", "pilotage-commercial-excel", "marche-hvac"]),
 ]
 
 
